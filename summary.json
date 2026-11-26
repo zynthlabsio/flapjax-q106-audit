@@ -1,0 +1,57 @@
+{
+  "task": "TSK-MEN295QQ (FlapJax Series 3, Q106)",
+  "chain": "BSC (chainId 56)",
+  "token": "0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df",
+  "treasury": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+  "window_cot": "2026-11-25 00:00:00 .. 23:59:59 COT (UTC-5)",
+  "window_utc": "2026-11-25T05:00:00Z .. 2026-11-26T05:00:00Z",
+  "first_block": 135595079,
+  "last_block": 135786969,
+  "first_block_ts_utc": "2026-11-25 05:00:00",
+  "last_block_ts_utc": "2026-11-26 04:59:59",
+  "num_transfers": 17,
+  "total_flapjax": "460,000",
+  "total_raw": "460000000000000000000000",
+  "distinct_recipients": 15,
+  "funder_groups": {
+    "0x7c34e9e21ee28a49ff0b84b61774119e6633359f": [
+      "0x207581ac0916523f674ba74d17910e2e2f7e51a0",
+      "0x4d2a5410f0d0733c0448e91e47608ebdc918a806",
+      "0x6e9c17439cf81247965f9543645cfc8e746c4588",
+      "0x75ca85a045b6648b31e335bc9742efebcaf778b4",
+      "0x7da3ca7215a7d39e6f0f29dac6ead13024ac7744",
+      "0x8043ed9e7b0b46322f2932de92fb5ec0a5a031fe",
+      "0xab97087102fa0d6a9373aaa5473224d00ae782f7",
+      "0xfb200657f7266157a45dfcc6c09690726daa24e6"
+    ],
+    "0xc76c41cd1ab2c6a730865cd58cfedfada6e631ab": [
+      "0xc00d98e7c3ba26c811a0763dbdc58b3c368b0fab"
+    ],
+    "0xe9b7b5192ca560abc0bc645a4f3b47968f39c464": [
+      "0xd01f18a13e8d84da238e2e0f18b4f81de5670dca"
+    ],
+    "0xa95b83af96d0b8a90bd507f2bd82ad8f3dbb86bc": [
+      "0xe1977ff4e6bb3ed670ebd1453690044495826104"
+    ]
+  },
+  "recipients_without_bnb_funder": [
+    "0x128edc3f509f19c7dcf866c9655f6b6e41db3ff6",
+    "0xa8962d89a8011fc3a03998104f9c1daac3ce9275",
+    "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+    "0xeb50468f2bb2af90cad3b684f5481398a5d40ab9"
+  ],
+  "funders_that_are_recipients": [],
+  "treasury_funded_recipients": [
+    "0x207581ac0916523f674ba74d17910e2e2f7e51a0",
+    "0x4d2a5410f0d0733c0448e91e47608ebdc918a806",
+    "0x6e9c17439cf81247965f9543645cfc8e746c4588",
+    "0x75ca85a045b6648b31e335bc9742efebcaf778b4",
+    "0x7da3ca7215a7d39e6f0f29dac6ead13024ac7744",
+    "0x8043ed9e7b0b46322f2932de92fb5ec0a5a031fe",
+    "0xab97087102fa0d6a9373aaa5473224d00ae782f7",
+    "0xfb200657f7266157a45dfcc6c09690726daa24e6"
+  ],
+  "distinct_operators_implied": 4,
+  "unexplained_transfers": [],
+  "uncovered_tx": "0x9384aa1c657d3f0722c818454b110b7dc38df0b7254b9ec76e6ada1d2124e244"
+}
