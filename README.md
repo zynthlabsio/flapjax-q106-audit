@@ -131,3 +131,14 @@ No claim has been accepted on this task yet (awardCount = 0), so any of the day'
 - The Etherscan API V2 free plan does not cover BSC (chain 56) — verified live again for this audit: "Free API access is not supported for this chain."
 - The main public BSC RPC endpoints rate-limited this environment mid-sweep; part of the log sweep was therefore routed through alternate public exits, and funder tracing used the Blast public archive endpoint. All queries are plain public reads and independently re-runnable.
 - Second-order links (who funded the external funders in Groups B–D) were not traced; groupings rest on first funders only, as scoped.
+
+## Balance-delta verification (added 2026-11-28)
+
+Post-submission preventive re-verification (prompted by a false-empty `eth_getLogs` result from some public RPC endpoints that corrupted a sibling audit in this series). The outflow figures above were reconciled against the treasury's archive balances, to the wei:
+
+- Archive `balanceOf(treasury)` (Blast public BSC archive) at block **135595078** (block before the window): `820300089903300425636543251` raw = 820,300,089.903300425636543251 FLAPJAX.
+- Archive `balanceOf(treasury)` at block **135786969** (last block of the window): `823013921462627737572929488` raw = 823,013,921.462627737572929488 FLAPJAX.
+- **Balance delta over the window: +2,713,831.559327311936386237 FLAPJAX** (raw `2713831559327311936386237`).
+- **Inflow in the window: exactly 1 incoming transfer** — 3,173,831.559327311936386237 FLAPJAX (raw `3173831559327311936386237`), block 135665759, tx [`0x038cddb05547542a2327255e8c49e419792560f71144eae79d75f125de8b7f6e`](https://bscscan.com/tx/0x038cddb05547542a2327255e8c49e419792560f71144eae79d75f125de8b7f6e) (swept via TokenPocket public BSC `eth_getLogs`, incoming direction).
+- **Outflow re-swept independently** (TokenPocket public BSC): **17 transfers, exactly 460,000 FLAPJAX** — identical to the figures above, including the same first transfer (`uncovered_tx` 0x9384aa1c…).
+- Reconciliation: inflow − outflow = 3,173,831.559327311936386237 − 460,000 = **+2,713,831.559327311936386237 FLAPJAX = the balance delta, exact to the wei**. No outflow is missing and none is double-counted. **Verdict: this audit is confirmed complete and correct.**
